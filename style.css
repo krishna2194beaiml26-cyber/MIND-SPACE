@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7ff;
+    color: #393344;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #eee6ff;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #7255a5;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514568;
+    margin: 7px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #986fc7;
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #f1eaff;
+}
+
+.hero h1 {
+    color: #654b91;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 22px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #8062ad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 22px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #62478e;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.page-title {
+    text-align: center;
+    color: #654b91;
+    margin: 35px 0 10px;
+    font-size: 30px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 28px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.card {
+    background-color: white;
+    width: 260px;
+    padding: 23px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ded6e8;
+    text-align: center;
+}
+
+.card h3 {
+    color: #7255a5;
+    margin-bottom: 8px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+.video-card {
+    background-color: white;
+    width: 290px;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ded6e8;
+}
+
+.video-image {
+    background-color: #e9defa;
+    height: 145px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    margin-bottom: 13px;
+}
+
+.video-card h3 {
+    color: #7255a5;
+    margin-bottom: 7px;
+}
+
+.video-card a {
+    color: #7655a6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.video-card a:hover {
+    text-decoration: underline;
+}
+
+.quote {
+    background-color: #eee6ff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 20px auto;
+    max-width: 700px;
+    color: #654b91;
+    font-size: 19px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 15px;
+    border: 1px solid #cbbbe2;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+}
+
+footer {
+    background-color: #eee6ff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    color: #514568;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
